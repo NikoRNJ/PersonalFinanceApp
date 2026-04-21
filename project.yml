@@ -16,8 +16,4 @@ targets:
       CODE_SIGNING_REQUIRED: "NO"
       CODE_SIGNING_ALLOWED: "NO"
     info:
-      properties:
-        CFBundleShortVersionString: "1.0"
-        CFBundleVersion: "1"
-        UILaunchScreen: {}
-        NSCameraUsageDescription: "Necesario para escanear boletas y tickets mediante OCR."
+      path: Info.plist
